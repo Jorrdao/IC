@@ -36,8 +36,3 @@ add_executable(bin2text bin2text.cpp $<TARGET_OBJECTS:Common>)
 # ----------------------------
 add_executable(wav_quant_enc wav_quant_enc.cpp $<TARGET_OBJECTS:Common>)
 add_executable(wav_quant_dec wav_quant_dec.cpp $<TARGET_OBJECTS:Common>)
-
-# ----------------------------
-# Ferramenta de recolha de dados
-# ----------------------------
-add_executable(collect_data collect_data.cpp)
